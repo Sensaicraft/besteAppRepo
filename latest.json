@@ -1,9 +1,9 @@
 {
-  "version": "1.4.3",
-  "versionCode": 10403,
-  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.3/beste-stream-1.4.3.apk",
-  "size": 6174227,
-  "sha256": "4a47e748c616410d3c5aebfa4c34b1034de16ca05981e583860c82f1b3ae4812",
-  "notes": "- Added: Glowing effect\n- Fixed: Animations",
-  "published": "2026-11-24T08:42:30Z"
+  "version": "1.4.4",
+  "versionCode": 10404,
+  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.4/beste-stream-1.4.4.apk",
+  "size": 6388532,
+  "sha256": "82ca3dfc8cf7ca3e8dcd7649310f5a4f14da39db24c876408e3dc01104b9688d",
+  "notes": "- Added: Several new events\n- Added: More event frames\n- Added: Frames per level\n- Added: Costume manager\n- Added: Option to rewatch old wrappeds\n- Reworked: Event tag selection",
+  "published": "2026-12-06T21:36:37Z"
 }
