@@ -1,9 +1,9 @@
 {
-  "version": "1.4.4",
-  "versionCode": 10404,
-  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.4/beste-stream-1.4.4.apk",
-  "size": 6388532,
-  "sha256": "82ca3dfc8cf7ca3e8dcd7649310f5a4f14da39db24c876408e3dc01104b9688d",
-  "notes": "- Added: Several new events\n- Added: More event frames\n- Added: Frames per level\n- Added: Costume manager\n- Added: Option to rewatch old wrappeds\n- Reworked: Event tag selection",
-  "published": "2026-12-06T21:36:37Z"
+  "version": "1.4.5",
+  "versionCode": 10405,
+  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.5/beste-stream-1.4.5.apk",
+  "size": 6435981,
+  "sha256": "b348b3f515afba9d2a9865579384fa32fc2a21a0ecaab00302b3e860096fe035",
+  "notes": "- Added: Option to rename Clips\n- Reworked: Design of whole profile page\n- Reworked: Design of public profile pages\n- Reworked: Design of Achievement popups\n- Reworked: Design of Login page\n- Reworked: Design of Quick Connect page\n- Reworked: Design of Switch Account page\n- Reworked: Design of Download page\n- Reworked: Design of Watch Room page\n- Fixed: Bug where global challenges did not Count correctly who took part\n- Fixed: Genres not getting mapped correctly\n- Fixed: XP not being counted correctly\n- Fixed: Wrapped counting Weekly challenge xp wrong\n- Reduced: Options in profile Dropdown\n- Reduced: Start-Up time",
+  "published": "2026-12-10T16:04:18Z"
 }
