@@ -1,9 +1,9 @@
 {
-  "version": "1.4.5",
-  "versionCode": 10405,
-  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.5/beste-stream-1.4.5.apk",
-  "size": 6435981,
-  "sha256": "b348b3f515afba9d2a9865579384fa32fc2a21a0ecaab00302b3e860096fe035",
-  "notes": "- Added: Option to rename Clips\n- Reworked: Design of whole profile page\n- Reworked: Design of public profile pages\n- Reworked: Design of Achievement popups\n- Reworked: Design of Login page\n- Reworked: Design of Quick Connect page\n- Reworked: Design of Switch Account page\n- Reworked: Design of Download page\n- Reworked: Design of Watch Room page\n- Fixed: Bug where global challenges did not Count correctly who took part\n- Fixed: Genres not getting mapped correctly\n- Fixed: XP not being counted correctly\n- Fixed: Wrapped counting Weekly challenge xp wrong\n- Reduced: Options in profile Dropdown\n- Reduced: Start-Up time",
-  "published": "2026-12-10T16:04:18Z"
+  "version": "1.4.6",
+  "versionCode": 10406,
+  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.6/beste-stream-1.4.6.apk",
+  "size": 6445950,
+  "sha256": "8df177cf11027a2c2051b2e5cc63aa855f1b02ae592101809f0a5ca02a5fcbff",
+  "notes": "- Added: Dropdown to select episodes for season download\n- Added: More costumes\n- Reworked: Admin-Page Designs\n- Reworked: Costumes to always show\n- Fixed: Check for Update being delayed\n- Fixed: Item Pages not showing all actors\n- Fixed: Message Popups not showing while watching",
+  "published": "2026-12-12T10:39:03Z"
 }
