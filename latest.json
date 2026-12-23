@@ -1,9 +1,9 @@
 {
-  "version": "1.4.6",
-  "versionCode": 10406,
-  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.6/beste-stream-1.4.6.apk",
-  "size": 6445950,
-  "sha256": "8df177cf11027a2c2051b2e5cc63aa855f1b02ae592101809f0a5ca02a5fcbff",
-  "notes": "- Added: Dropdown to select episodes for season download\n- Added: More costumes\n- Reworked: Admin-Page Designs\n- Reworked: Costumes to always show\n- Fixed: Check for Update being delayed\n- Fixed: Item Pages not showing all actors\n- Fixed: Message Popups not showing while watching",
-  "published": "2026-12-12T10:39:03Z"
+  "version": "1.4.7",
+  "versionCode": 10407,
+  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.7/beste-stream-1.4.7.apk",
+  "size": 6457714,
+  "sha256": "26514f8916867ab93aa414a67b008b241a9330977be54bdf33612df4700e2993",
+  "notes": "- Added: 1 achievement and title\n- Added: Marking for filler episodes\n- Added: Extra event backgrounds for mobile to fit sizing\n- Reworked: Library conquering to show 2 decimals\n- Fixed: Not being able to copy own playlists",
+  "published": "2026-12-23T11:37:41Z"
 }
