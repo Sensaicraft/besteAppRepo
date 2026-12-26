@@ -1,9 +1,9 @@
 {
-  "version": "1.4.7",
-  "versionCode": 10407,
-  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.7/beste-stream-1.4.7.apk",
-  "size": 6457714,
-  "sha256": "26514f8916867ab93aa414a67b008b241a9330977be54bdf33612df4700e2993",
-  "notes": "- Added: 1 achievement and title\n- Added: Marking for filler episodes\n- Added: Extra event backgrounds for mobile to fit sizing\n- Reworked: Library conquering to show 2 decimals\n- Fixed: Not being able to copy own playlists",
-  "published": "2026-12-23T11:37:41Z"
+  "version": "1.4.8",
+  "versionCode": 10408,
+  "url": "https://github.com/Sensaicraft/besteAppRepo/releases/download/v1.4.8/beste-stream-1.4.8.apk",
+  "size": 6463147,
+  "sha256": "ebc80c8438b603dff6888a25f1a597d06b2011f3066fe99c449334eac70fd90a",
+  "notes": "- Reduced: loading times for most pages by 90%\n- Fixed: bug where large amounts of episodes could not be removed from playlists",
+  "published": "2026-12-26T13:43:09Z"
 }
